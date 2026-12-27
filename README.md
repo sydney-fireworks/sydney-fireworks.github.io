@@ -7,7 +7,7 @@
 자료 출처
 
 - 해안선, 길, 건물 윤곽과 층수: © OpenStreetMap 기여자 (ODbL)
-- 땅의 높낮이, 항공사진에서 뽑은 나무 자리: NSW Spatial Services
+- 땅의 높낮이, 항공사진(2022년 전후)에서 뽑은 나무·숲길·물가: NSW Spatial Services
 - 나무의 양과 높이: NSW 정부 Greater Sydney Canopy 2024
 - 사진: Wikimedia Commons (작가와 라이선스는 지도 안 사진 화면에 표시)
 
