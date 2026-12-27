@@ -2,6 +2,8 @@
 
 시드니 새해 불꽃놀이 명당 52곳을 3D로 걸어 다니며 미리 보는 웹 지도입니다.
 
+바로 보기: https://sydney-fireworks.github.io/
+
 자료 출처
 
 - 해안선, 길, 건물 윤곽과 층수: © OpenStreetMap 기여자 (ODbL)
